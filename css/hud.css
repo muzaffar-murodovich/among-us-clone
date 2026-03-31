@@ -1,0 +1,22 @@
+/* ── Task Overlay (Minigame) ─────────────────────────────── */
+
+#task-overlay .panel {
+    min-width: 350px;
+}
+
+#task-overlay h2 {
+    color: #00ff88;
+}
+
+#task-key {
+    font-size: 64px;
+    color: #f1c40f;
+    margin: 20px 0;
+    text-shadow: 0 0 20px rgba(241, 196, 15, 0.5);
+}
+
+#task-feedback {
+    font-size: 14px;
+    color: #e74c3c;
+    min-height: 20px;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280">
+    <title>Among Us - Single Player</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/panels.css">
+    <link rel="stylesheet" href="css/hud.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+
+        <!-- Task Minigame Overlay -->
+        <div id="task-overlay" class="overlay hidden">
+            <div class="panel">
+                <h2>Complete Task</h2>
+                <p>Press the key:</p>
+                <div id="task-key">?</div>
+                <p id="task-feedback"></p>
+            </div>
+        </div>
+
+        <!-- Discussion Panel -->
+        <div id="discussion-panel" class="overlay hidden">
+            <div class="panel">
+                <h2>Discussion</h2>
+                <p id="discuss-reason"></p>
+                <div id="discuss-statements"></div>
+                <div id="discuss-timer">30s</div>
+            </div>
+        </div>
+
+        <!-- Voting Panel -->
+        <div id="vote-panel" class="overlay hidden">
+            <div class="panel">
+                <h2>Vote</h2>
+                <p>Who is the impostor?</p>
+                <div id="vote-list"></div>
+            </div>
+        </div>
+
+        <!-- Result Panel -->
+        <div id="result-panel" class="overlay hidden">
+            <div class="panel">
+                <h2>Ejection</h2>
+                <p id="result-text"></p>
+            </div>
+        </div>
+
+        <!-- End Panel -->
+        <div id="end-panel" class="overlay hidden">
+            <div class="panel">
+                <h2 id="end-title">GAME OVER</h2>
+                <p id="end-message"></p>
+                <button id="restart-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts (order matters: constants → map → player → bot → tasks → phases → renderer → input → main) -->
+    <script src="js/constants.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/bot.js"></script>
+    <script src="js/tasks.js"></script>
+    <script src="js/phases.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
