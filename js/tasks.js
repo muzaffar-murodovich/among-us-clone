@@ -27,7 +27,7 @@ function handleTaskKey(key) {
         closeTaskMinigame();
         checkWinCondition();
     } else {
-        document.getElementById('task-feedback').textContent = 'Wrong key! Try again.';
+        document.getElementById('task-feedback').textContent = "Noto'g'ri tugma! Qayta urinib ko'ring.";
     }
 }
 

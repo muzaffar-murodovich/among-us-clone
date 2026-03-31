@@ -26,7 +26,7 @@ function initInput() {
                 const body = getNearbyBody();
                 if (body) {
                     body.reported = true;
-                    startDiscussion('You reported a body!');
+                    startDiscussion('Siz jasad haqida xabar berdingiz!');
                 }
             }
         }

@@ -13,7 +13,7 @@ function startDiscussion(reason) {
     if (game.phase !== PHASES.GAME) return;
     game.phase = PHASES.DISCUSS;
     game.timer = DISCUSS_TIME;
-    game.discussionReason = reason || 'Emergency meeting!';
+    game.discussionReason = reason || 'Favqulodda yig\'ilish!';
 
     closeTaskMinigame();
 
@@ -82,7 +82,7 @@ function startVoting() {
         }
         const skipBtn = document.createElement('button');
         skipBtn.className = 'vote-btn skip-btn';
-        skipBtn.textContent = 'Skip Vote';
+        skipBtn.textContent = "Ovozni o'tkazib yuborish";
         skipBtn.onclick = () => castVote('skip');
         listEl.appendChild(skipBtn);
     }
@@ -141,7 +141,7 @@ function showVoteResult() {
     const resultText = document.getElementById('result-text');
 
     if (!ejectedName) {
-        resultText.textContent = 'No one was ejected. (Skipped)';
+        resultText.textContent = "Hech kim chiqarilmadi. (O'tkazib yuborildi)";
     } else {
         // Eject the player or bot
         let ejectedEntity = null;
@@ -154,7 +154,7 @@ function showVoteResult() {
         }
 
         const wasImpostor = ejectedEntity && ejectedEntity.role === 'impostor';
-        resultText.textContent = `${ejectedName} was ejected. ${wasImpostor ? 'They were the Impostor!' : 'They were not the Impostor.'}`;
+        resultText.textContent = `${ejectedName} chiqarib yuborildi. ${wasImpostor ? 'Ular soxta edi!' : 'Ular soxta emas edi.'}`;
     }
 
     // Check win after ejection
@@ -218,13 +218,13 @@ function endGame(winner) {
     const impostor = bots.find(b => b.role === 'impostor');
 
     if (winner === 'crewmates') {
-        endTitle.textContent = 'CREWMATES WIN!';
+        endTitle.textContent = "EKIPAJ G'ALABA QOZONDI!";
         endTitle.style.color = '#2ecc71';
-        endMsg.textContent = `The impostor was ${impostor ? impostor.name : 'unknown'}.`;
+        endMsg.textContent = `Soxta ${impostor ? impostor.name : 'noma\'lum'} edi.`;
     } else {
-        endTitle.textContent = 'IMPOSTOR WINS!';
+        endTitle.textContent = "SOXTA G'ALABA QILDI!";
         endTitle.style.color = '#e74c3c';
-        endMsg.textContent = `The impostor was ${impostor ? impostor.name : 'unknown'}.`;
+        endMsg.textContent = `Soxta ${impostor ? impostor.name : 'noma\'lum'} edi.`;
     }
 }
 

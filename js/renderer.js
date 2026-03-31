@@ -71,7 +71,7 @@ function drawTaskSpots() {
             ctx.fillStyle = '#fff';
             ctx.font = '10px monospace';
             ctx.textAlign = 'center';
-            ctx.fillText('TASK', ts.x, ts.y + 4);
+            ctx.fillText('VAZIFA', ts.x, ts.y + 4);
         }
     }
 }
@@ -153,17 +153,17 @@ function drawHUD() {
     ctx.fillStyle = '#fff';
     ctx.font = '12px monospace';
     ctx.textAlign = 'center';
-    ctx.fillText(`Tasks: ${player.tasksCompleted}/${player.totalTasks}`, barX + barW / 2, barY + 14);
+    ctx.fillText(`Vazifalar: ${player.tasksCompleted}/${player.totalTasks}`, barX + barW / 2, barY + 14);
 
     // Phase label
     ctx.fillStyle = '#fff';
     ctx.font = 'bold 14px monospace';
     ctx.textAlign = 'right';
-    ctx.fillText(`Phase: ${game.phase}`, CANVAS_W - 20, CANVAS_H - 24);
+    ctx.fillText(`Bosqich: ${game.phase}`, CANVAS_W - 20, CANVAS_H - 24);
 
     // Alive count
     const aliveCount = bots.filter(b => b.alive).length + (player.alive ? 1 : 0);
-    ctx.fillText(`Alive: ${aliveCount}/5`, CANVAS_W - 20, CANVAS_H - 6);
+    ctx.fillText(`Tirik: ${aliveCount}/5`, CANVAS_W - 20, CANVAS_H - 6);
 
     // If player is dead
     if (!player.alive && game.phase === PHASES.GAME) {
@@ -172,10 +172,10 @@ function drawHUD() {
         ctx.fillStyle = '#e74c3c';
         ctx.font = 'bold 36px monospace';
         ctx.textAlign = 'center';
-        ctx.fillText('YOU DIED', CANVAS_W / 2, CANVAS_H / 2);
+        ctx.fillText("SIZ O'LDINGIZ", CANVAS_W / 2, CANVAS_H / 2);
         ctx.fillStyle = '#fff';
         ctx.font = '16px monospace';
-        ctx.fillText('Watching as ghost...', CANVAS_W / 2, CANVAS_H / 2 + 30);
+        ctx.fillText('Arvoh sifatida kuzatyapsiz...', CANVAS_W / 2, CANVAS_H / 2 + 30);
     }
 }
 
@@ -186,8 +186,8 @@ function drawInteractHint() {
     const body = getNearbyBody();
 
     const hints = [];
-    if (task) hints.push('[F] Do Task');
-    if (body) hints.push('[R] Report Body');
+    if (task) hints.push('[F] Vazifani bajaring');
+    if (body) hints.push('[R] Jasadni bildiring');
 
     if (hints.length > 0) {
         ctx.fillStyle = 'rgba(0,0,0,0.7)';

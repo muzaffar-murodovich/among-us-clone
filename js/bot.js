@@ -100,7 +100,7 @@ function updateCrewmateBot(bot, dt) {
             const dist = Math.hypot(bot.x - other.x, bot.y - other.y);
             if (dist < INTERACT_DISTANCE && Math.random() < 0.02) {
                 other.reported = true;
-                startDiscussion(bot.name + ' reported a body!');
+                startDiscussion(bot.name + ' jasad haqida xabar berdi!');
                 return;
             }
         }

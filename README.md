@@ -1,4 +1,4 @@
-# Among Us - Single Player Clone
+# Among Us - Single Player Clone (the task I was given by my uni teacher)
 
 A minimal single-player clone of **Among Us** built with pure HTML, CSS, and vanilla JavaScript. No frameworks, no libraries, no internet required — just open `index.html` in a browser.
 

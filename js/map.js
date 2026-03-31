@@ -1,10 +1,10 @@
 // ── Map: rooms, corridors, walls, task spots ───────────────
 
 const ROOMS = [
-    { name: 'Cafeteria',  x: 80,  y: 60,  w: 300, h: 240 },
-    { name: 'Electrical', x: 80,  y: 420, w: 300, h: 240 },
-    { name: 'Reactor',    x: 900, y: 60,  w: 300, h: 240 },
-    { name: 'MedBay',     x: 900, y: 420, w: 300, h: 240 },
+    { name: 'Oshxona',     x: 80,  y: 60,  w: 300, h: 240 },
+    { name: 'Elektr xonasi', x: 80,  y: 420, w: 300, h: 240 },
+    { name: 'Reaktor',     x: 900, y: 60,  w: 300, h: 240 },
+    { name: 'Tibbiy xona', x: 900, y: 420, w: 300, h: 240 },
 ];
 
 const CORRIDORS = [
@@ -34,10 +34,10 @@ const CORRIDORS = [
 
 // One task spot per room (center-ish of each room)
 const TASK_SPOTS = [
-    { x: 230, y: 180, room: 'Cafeteria',  done: false },
-    { x: 230, y: 540, room: 'Electrical', done: false },
-    { x: 1050, y: 180, room: 'Reactor',   done: false },
-    { x: 1050, y: 540, room: 'MedBay',    done: false },
+    { x: 230, y: 180, room: 'Oshxona',  done: false },
+    { x: 230, y: 540, room: 'Elektr xonasi', done: false },
+    { x: 1050, y: 180, room: 'Reaktor',   done: false },
+    { x: 1050, y: 540, room: 'Tibbiy xona',    done: false },
 ];
 
 // Build walkable rectangles list (rooms + corridors)

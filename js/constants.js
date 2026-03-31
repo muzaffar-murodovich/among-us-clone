@@ -28,27 +28,27 @@ const COLORS = {
     hud: '#ecf0f1',
 };
 
-const NAMES = ['You', 'Red', 'Green', 'Yellow', 'Purple'];
+const NAMES = ['Siz', 'Qizil', 'Yashil', 'Sariq', 'Binafsha'];
 
 const PHASES = {
-    GAME: 'GAME',
-    DISCUSS: 'DISCUSS',
-    VOTE: 'VOTE',
-    RESULT: 'RESULT',
-    END: 'END',
+    GAME: "O'YIN",
+    DISCUSS: 'MUHOKAMA',
+    VOTE: 'OVOZ',
+    RESULT: 'NATIJA',
+    END: 'TUGASH',
 };
 
 const SUSPICION_LINES = [
-    "{name} was acting sus near Electrical.",
-    "I saw {name} vent!",
-    "{name} was following me.",
-    "I think {name} is safe, I was with them.",
-    "{name} was nowhere near the body.",
-    "I don't trust {name} at all.",
-    "{name} seems kinda sus.",
-    "I was doing tasks, didn't see anything.",
-    "{name} was in MedBay the whole time.",
-    "Skip vote, we have no info.",
-    "{name} self-reported, that's sus!",
-    "I think it's {name}, they were alone in Reactor.",
+    "{name} Elektr xonasi yaqinida shubhali harakat qildi.",
+    "Men {name}ni ventilyatsiyadan o'tganini ko'rdim!",
+    "{name} meni kuzatib yurdi.",
+    "Menimcha {name} yaxshi, men u bilan edim.",
+    "{name} jasad yaqinida emas edi.",
+    "Men {name}ga umuman ishonmayman.",
+    "{name} biroz shubhali ko'rinadi.",
+    "Men vazifalar bajarayotgan edim, hech narsa ko'rmadim.",
+    "{name} butun vaqt Tibbiy xonada edi.",
+    "Ovozni o'tkazib yuboring, ma'lumot yo'q.",
+    "{name} o'zi xabar berdi, bu shubhali!",
+    "Menimcha {name}, ular Reaktorda yolg'iz edi.",
 ];
